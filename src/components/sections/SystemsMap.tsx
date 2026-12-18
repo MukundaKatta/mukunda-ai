@@ -25,11 +25,6 @@ const layers = [
   },
 ]
 
-const proofPoints = [
-  { label: 'Retrieval speed', value: '', caption: 'latency improvement' },
-  { label: 'Knowledge scale', value: '', caption: 'enterprise records' },
-]
-
 export function SystemsMap() {
   return (
     <section id="systems" className="relative overflow-hidden bg-black px-6 py-24 text-white">
@@ -46,16 +41,6 @@ export function SystemsMap() {
             <p className="mt-5 max-w-xl text-base leading-relaxed text-slate-300">
               The work centers on dependable AI: grounded retrieval, measurable quality, model risk controls, and cloud platforms that can move from prototype to production without losing their shape.
             </p>
-
-            <div className="mt-8 grid grid-cols-3 gap-3">
-              {proofPoints.map((point) => (
-                <div key={point.label} className="group border-l border-cyan-200/25 pl-4 transition-colors duration-300 hover:border-cyan-200/60">
-                  <p className="nums-tabular text-3xl font-extrabold tracking-tight text-white">{point.value}</p>
-                  <p className="mt-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">{point.label}</p>
-                  <p className="mt-1 text-xs text-slate-300">{point.caption}</p>
-                </div>
-              ))}
-            </div>
           </div>
         </ScrollReveal>
 

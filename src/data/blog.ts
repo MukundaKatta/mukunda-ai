@@ -11,24 +11,6 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
-    title: '',
-    excerpt: '',
-    date: '2025-03-15',
-    readTime: '12 min',
-    tags: ['RAG', 'LangGraph', 'AI Architecture'],
-    slug: 'agentic-rag-pipeline',
-    featured: true,
-  },
-  {
-    title: '',
-    excerpt: '',
-    date: '2025-02-20',
-    readTime: '8 min',
-    tags: ['AWS', 'Cost Optimization', 'ML Ops'],
-    slug: 'sagemaker-to-bedrock-migration',
-    featured: true,
-  },
-  {
     title: 'AI Model Risk Governance: 23 Automated Tests for Production LLMs',
     excerpt: 'Building a comprehensive evaluation framework with PII detection, bias analysis, hallucination grounding, and toxicity scoring for enterprise AI compliance.',
     date: '2025-01-10',

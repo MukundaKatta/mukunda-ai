@@ -13,8 +13,7 @@ export const experiences: Experience[] = [
     role: 'AI/ML Engineer',
     period: 'Aug 2025 — Present',
     type: 'AI & Automation',
-    highlights: [
-    ],
+    highlights: [],
     featured: true,
   },
   {

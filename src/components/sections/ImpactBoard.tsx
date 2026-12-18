@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { ArrowUpRight, BadgeCheck, CircuitBoard, Gauge, Landmark, ShieldCheck } from 'lucide-react'
+import { ArrowUpRight, BadgeCheck, Landmark, ShieldCheck } from 'lucide-react'
 import { ScrollReveal } from '../ui/ScrollReveal'
 
 const impactRows = [
@@ -10,22 +10,10 @@ const impactRows = [
     detail: 'Production AI systems built for governed, high-scale environments.',
   },
   {
-    icon: Gauge,
-    label: 'Performance',
-    value: '',
-    detail: 'Retrieval latency improvement through cloud architecture redesign.',
-  },
-  {
     icon: ShieldCheck,
     label: 'Trust Layer',
     value: '23 tests',
     detail: 'Automated model-risk evaluation across privacy, bias, and grounding.',
-  },
-  {
-    icon: CircuitBoard,
-    label: 'Knowledge Ops',
-    value: '',
-    detail: 'Enterprise records processed through ingestion and evaluation loops.',
   },
 ]
 
